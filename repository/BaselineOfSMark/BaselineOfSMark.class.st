@@ -26,5 +26,5 @@ BaselineOfSMark >> baseline: spec [
 				with:
 					#( 'SMark' 'SMark-DeltaBlue' 'CL-Benchmarks-Game'
 					   'ConfigurationOfBenchmarking' 'NPB' 'SMark-Richards'
-					   'SMark_SOM' 'SOM-Benchmarks' ) ]
+					   'SMark-SOM' 'SOM-Benchmarks' ) ]
 ]
