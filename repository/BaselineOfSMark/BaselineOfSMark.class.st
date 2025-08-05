@@ -17,7 +17,7 @@ BaselineOfSMark >> baseline: spec [
 			spec package: 'ConfigurationOfBenchmarking'.
 			spec package: 'NPB'.
 			spec package: 'SMark-Richards'.
-			spec package: 'SMark_SOM'.
+			spec package: 'SMark-SOM'.
 			spec package: 'SOM-Benchmarks'.
 
 			spec
