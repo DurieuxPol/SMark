@@ -1,1 +1,1 @@
-Package { #name : #BaselineOfSMark }
+Package { #name : 'BaselineOfSMark' }
